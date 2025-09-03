@@ -1,0 +1,159 @@
+{
+  "heading": "Reflection Symmetry",
+  "topics": [
+    {
+      "heading": "Reflection Symmetry",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Is your pillow the same on both sides?",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Is your school bag the same on both sides?<br><img width='30%' src='./assests/images/1.png'>",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Does a mobile phone show reflection to its other half?<br><img width='30%' src='./assests/images/2.png'>",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Does the chair show reflection to its other half?<br><img width='30%' src='./assests/images/3.png'>",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Do your dinner plates reflect the other half?<br><img width='30%' src='./assests/images/4.png'>",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Does the letter Z show reflection to its other half?<br><img width='30%' src='./assests/images/5.png'>",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Does the letter J show reflection to its other half?<br><img width='30%' src='./assests/images/6.png'>",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Does the letter T show reflection to its other half?",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Does the digit 2 show reflection to its other half?<br><img width='30%' src='./assests/images/7.png'>",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "I have four equal sides and can fold into matching halves. Who am I?<br><img width='30%' src='./assests/images/8.png'>",
+    "options": [
+      {"text": "Rectangle"},
+      {"text": "Triangle"},
+      {"text": "Square"},
+      {"text": "Circle"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "I open and close. When I am closed, both sides match. Who am I?",
+    "options": [
+      {"text": "SchoolBag"},
+      {"text": "Book"},
+      {"text": "Box"},
+      {"text": "Ball"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "I show your face back to you. Who am I?",
+    "options": [
+      {"text": "Water"},
+      {"text": "Mirror"},
+      {"text": "Book"},
+      {"text": "Moon"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "I fly with 2 equal wings. Who am I?",
+    "options": [
+      {"text": "Ostrich"},
+      {"text": "Cocktoo"},
+      {"text": "Butterfly"},
+      {"text": "Kakapo"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "Which of the following letters is the same when divided by half?",
+    "options": [
+      {"text": "J"},
+      {"text": "R"},
+      {"text": "X"},
+      {"text": "N"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "__________ symmetry means “mirror halves”",
+    "options": [
+      {"text": "Translation"},
+      {"text": "Same"},
+      {"text": "Mirror"},
+      {"text": "Reflection"}
+    ],
+    "answer": 3
+  }
+]
+
+      
+    }
+  ]
+}
